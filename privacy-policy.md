@@ -1,4 +1,3 @@
-تمام، ده نسخة معدلة من Privacy Policy لتطبيقك Tasbih Pro مع البريد الإلكتروني بتاعك:
 
 Privacy Policy
 Introduction
